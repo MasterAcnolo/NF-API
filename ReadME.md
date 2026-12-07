@@ -3,7 +3,7 @@
 Express API to retrieve data about NF's music. Available at:
 
 ```
-https://nf-api-c24p.onrender.com/api/musiques
+https://nf-api.acnolo.fr/api/musiques
 ```
 
 # Setup
